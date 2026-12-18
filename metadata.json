@@ -1,0 +1,6 @@
+{
+  "name": "Street Dash",
+  "description": "A colorful 2D city endless runner optimized for mobile touch controls. Jump over barriers and cars, slide under overhead signs, and collect shiny gold coins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
